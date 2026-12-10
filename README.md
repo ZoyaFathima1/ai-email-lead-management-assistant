@@ -117,3 +117,21 @@ Through this project, I explored:
 This project was developed as a hands-on learning experience to understand AI automation, workflow design, and practical integration between different tools.
 
 The focus was not just on making workflows run, but also on understanding how the individual components work together.
+
+
+## 📸 Project Screenshots
+
+### Automation Workflows
+
+![Screenshot 1](docs/screenshots/Screenshot%202026-12-09%20231237.png)
+
+![Screenshot 2](docs/screenshots/Screenshot%202026-12-09%20231321.png)
+
+![Screenshot 3](docs/screenshots/Screenshot%202026-12-09%20231401.png)
+
+![Screenshot 4](docs/screenshots/Screenshot%202026-12-09%20231601.png)
+
+![Screenshot 5](docs/screenshots/Screenshot%202026-12-09%20231734.png)
+
+![Screenshot 6](docs/screenshots/Screenshot%202026-12-09%20232105.png)
+
